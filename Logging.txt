@@ -1,0 +1,582 @@
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-26T05:49:09.055642100
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/maps/api/place/delete/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "place_id": "null"
+}
+HTTP/1.1 404 Not Found
+Date: Sun, 26 Apr 2026 10:49:11 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 69
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "msg": "Delete operation failed, looks like the data doesn't exists"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-26T05:50:47.542124400
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "accuracy": 60,
+    "name": "Robin Des",
+    "phone_number": "6096754677",
+    "address": "Spices",
+    "website": "rahulshettyaceademy.com",
+    "language": "Engl",
+    "types": [
+        "Shoe Park",
+        "Shop"
+    ],
+    "location": {
+        "lat": -38.383494,
+        "lng": 33.427362
+    }
+}
+HTTP/1.1 200 OK
+Date: Sun, 26 Apr 2026 10:50:51 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 194
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK",
+    "place_id": "89b6fa96f486ff8bff47d8abab4c3c72",
+    "scope": "APP",
+    "reference": "0ba54c30f707d007d1ddc57551e4d1a80ba54c30f707d007d1ddc57551e4d1a8",
+    "id": "0ba54c30f707d007d1ddc57551e4d1a8"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-26T05:50:52.603017500
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=89b6fa96f486ff8bff47d8abab4c3c72
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+				place_id=89b6fa96f486ff8bff47d8abab4c3c72
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sun, 26 Apr 2026 10:50:54 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 223
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "location": {
+        "latitude": "-38.383494",
+        "longitude": "33.427362"
+    },
+    "accuracy": "60",
+    "name": "Robin Des",
+    "phone_number": "6096754677",
+    "address": "Spices",
+    "types": "Shoe Park,Shop",
+    "website": "rahulshettyaceademy.com",
+    "language": "Engl"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-26T05:50:57.973296
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/maps/api/place/delete/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "place_id": "89b6fa96f486ff8bff47d8abab4c3c72"
+}
+HTTP/1.1 200 OK
+Date: Sun, 26 Apr 2026 10:50:58 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 15
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-30T18:24:13.420412200
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "accuracy": 60,
+    "name": "Robin Deshwal",
+    "phone_number": "6096754677",
+    "address": "8617 spicewood Springs rd",
+    "website": "rahulshettyaceademy.com",
+    "language": "English",
+    "types": [
+        "Shoe Park",
+        "Shop"
+    ],
+    "location": {
+        "lat": -38.383494,
+        "lng": 33.427362
+    }
+}
+HTTP/1.1 200 OK
+Date: Thu, 30 Apr 2026 23:24:17 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 194
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK",
+    "place_id": "8b46a3a7a9d25e15f15608a0cee02020",
+    "scope": "APP",
+    "reference": "5e3df377d5f47d68c644951983acadc65e3df377d5f47d68c644951983acadc6",
+    "id": "5e3df377d5f47d68c644951983acadc6"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-30T18:24:20.416252
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "accuracy": 60,
+    "name": "Arjun Tend",
+    "phone_number": "6096754677",
+    "address": "Terrazo",
+    "website": "rahulshettyaceademy.com",
+    "language": "Japanese",
+    "types": [
+        "Shoe Park",
+        "Shop"
+    ],
+    "location": {
+        "lat": -38.383494,
+        "lng": 33.427362
+    }
+}
+HTTP/1.1 200 OK
+Date: Thu, 30 Apr 2026 23:24:21 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 194
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK",
+    "place_id": "e1a476f86aff6f23a341193cac91630b",
+    "scope": "APP",
+    "reference": "b7045becae0644eb73451714c2131aa0b7045becae0644eb73451714c2131aa0",
+    "id": "b7045becae0644eb73451714c2131aa0"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-30T18:24:21.477549700
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "accuracy": 60,
+    "name": "Deepal S",
+    "phone_number": "6096754677",
+    "address": "Spicewood",
+    "website": "rahulshettyaceademy.com",
+    "language": "Hindi",
+    "types": [
+        "Shoe Park",
+        "Shop"
+    ],
+    "location": {
+        "lat": -38.383494,
+        "lng": 33.427362
+    }
+}
+HTTP/1.1 200 OK
+Date: Thu, 30 Apr 2026 23:24:22 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 194
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK",
+    "place_id": "ce432efd09a0d630b0760343518014c6",
+    "scope": "APP",
+    "reference": "4994f7d757db0fb1ba5b1843289694ad4994f7d757db0fb1ba5b1843289694ad",
+    "id": "4994f7d757db0fb1ba5b1843289694ad"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-30T18:24:22.407320700
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "accuracy": 60,
+    "name": "Robin Deshwal",
+    "phone_number": "6096754677",
+    "address": "8617 spicewood Springs rd",
+    "website": "rahulshettyaceademy.com",
+    "language": "English",
+    "types": [
+        "Shoe Park",
+        "Shop"
+    ],
+    "location": {
+        "lat": -38.383494,
+        "lng": 33.427362
+    }
+}
+HTTP/1.1 200 OK
+Date: Thu, 30 Apr 2026 23:24:23 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 194
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK",
+    "place_id": "18770356d65a926c75edb210a2df1f2b",
+    "scope": "APP",
+    "reference": "4924800d5146250fbaec1767f98c9d484924800d5146250fbaec1767f98c9d48",
+    "id": "4924800d5146250fbaec1767f98c9d48"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-30T18:24:23.429881800
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "accuracy": 60,
+    "name": "Arjun Tend",
+    "phone_number": "6096754677",
+    "address": "Terrazo",
+    "website": "rahulshettyaceademy.com",
+    "language": "Japanese",
+    "types": [
+        "Shoe Park",
+        "Shop"
+    ],
+    "location": {
+        "lat": -38.383494,
+        "lng": 33.427362
+    }
+}
+HTTP/1.1 200 OK
+Date: Thu, 30 Apr 2026 23:24:24 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 194
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK",
+    "place_id": "5a49e733fa9e5661587877c82169f02c",
+    "scope": "APP",
+    "reference": "1f28c6487d54aa4d953fe30ee8a9eb4e1f28c6487d54aa4d953fe30ee8a9eb4e",
+    "id": "1f28c6487d54aa4d953fe30ee8a9eb4e"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-30T18:24:24.435637500
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=5a49e733fa9e5661587877c82169f02c
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+				place_id=5a49e733fa9e5661587877c82169f02c
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Thu, 30 Apr 2026 23:24:25 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 229
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "location": {
+        "latitude": "-38.383494",
+        "longitude": "33.427362"
+    },
+    "accuracy": "60",
+    "name": "Arjun Tend",
+    "phone_number": "6096754677",
+    "address": "Terrazo",
+    "types": "Shoe Park,Shop",
+    "website": "rahulshettyaceademy.com",
+    "language": "Japanese"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-30T18:24:29.147951500
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "accuracy": 60,
+    "name": "Deepal S",
+    "phone_number": "6096754677",
+    "address": "Spicewood",
+    "website": "rahulshettyaceademy.com",
+    "language": "Hindi",
+    "types": [
+        "Shoe Park",
+        "Shop"
+    ],
+    "location": {
+        "lat": -38.383494,
+        "lng": 33.427362
+    }
+}
+HTTP/1.1 200 OK
+Date: Thu, 30 Apr 2026 23:24:29 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 194
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK",
+    "place_id": "80278f5913fb288d7962a5031eb0c67e",
+    "scope": "APP",
+    "reference": "5f07732462befa50bc09d10692d0d9685f07732462befa50bc09d10692d0d968",
+    "id": "5f07732462befa50bc09d10692d0d968"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-30T18:24:30.058951900
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=80278f5913fb288d7962a5031eb0c67e
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+				place_id=80278f5913fb288d7962a5031eb0c67e
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Thu, 30 Apr 2026 23:24:30 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 226
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "location": {
+        "latitude": "-38.383494",
+        "longitude": "33.427362"
+    },
+    "accuracy": "60",
+    "name": "Deepal S",
+    "phone_number": "6096754677",
+    "address": "Spicewood",
+    "types": "Shoe Park,Shop",
+    "website": "rahulshettyaceademy.com",
+    "language": "Hindi"
+}
+
+================ New API Scenario Started ================
+Execution Time: 2026-04-30T18:24:32.832721400
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/maps/api/place/delete/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "place_id": "80278f5913fb288d7962a5031eb0c67e"
+}
+HTTP/1.1 200 OK
+Date: Thu, 30 Apr 2026 23:24:33 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Strict-Transport-Security: max-age=604800; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 15
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK"
+}
